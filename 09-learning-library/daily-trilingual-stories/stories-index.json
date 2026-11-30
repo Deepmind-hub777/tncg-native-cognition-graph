@@ -1,0 +1,587 @@
+{
+  "schema_version": "1.0.0",
+  "project": "TNCG Daily Trilingual Stories",
+  "source_repository": "Deepmind-hub777/tncg-native-cognition-graph",
+  "source_directory": "09-learning-library/daily-trilingual-stories/",
+  "generated_at": "2026-11-30",
+  "audit_scope": "GitHub directory inventory and structural keyword/heading checks; not a full semantic or historical fact-check.",
+  "languages": [
+    "zh-Hant",
+    "en",
+    "th"
+  ],
+  "tracks": [
+    "adult",
+    "children"
+  ],
+  "summary": {
+    "story_files": 18,
+    "distinct_day_numbers": 17,
+    "days_with_duplicate_files": [
+      2
+    ],
+    "structural_presence_check": "18/18 show adult/children track, three language markers, vocabulary, sentence patterns, speaking/role-play and TNCG graph markers",
+    "publication_ready": 0
+  },
+  "publication_rule": "Petros must not show records with petros_visible=false. Promote only after manual content and source review.",
+  "stories": [
+    {
+      "id": "TNCG-STORY-001",
+      "day": 1,
+      "date": "2026-11-14",
+      "title": "TNCG 每日三語故事｜第 1／30 天",
+      "file": "2026-11-14-day-01-jesus-calls-the-disciples.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-002",
+      "day": 2,
+      "date": "2026-11-15",
+      "title": "TNCG 每日三語故事｜第 2／30 天（正式修訂版）",
+      "file": "2026-11-15-day-02-antioch-church-v2.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "review_required_duplicate_day",
+      "petros_visible": false,
+      "notes": "Day 2 has two distinct files; do not publish either as canonical until owner confirms."
+    },
+    {
+      "id": "TNCG-STORY-003",
+      "day": 2,
+      "date": "2026-11-15",
+      "title": "TNCG 每日三語故事｜第 2／30 天",
+      "file": "2026-11-15-day-02-jesus-calms-the-storm.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "review_required_duplicate_day",
+      "petros_visible": false,
+      "notes": "Day 2 has two distinct files; do not publish either as canonical until owner confirms."
+    },
+    {
+      "id": "TNCG-STORY-004",
+      "day": 3,
+      "date": "2026-11-16",
+      "title": "TNCG 每日三語故事｜Day 03",
+      "file": "2026-11-16-day-03-ann-judson-thai-bible.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-005",
+      "day": 4,
+      "date": "2026-11-17",
+      "title": "TNCG 每日三語故事｜Day 04",
+      "file": "2026-11-17-day-04-lanna-chiang-mai-community.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-006",
+      "day": 5,
+      "date": "2026-11-18",
+      "title": "TNCG 每日三語故事｜第 5／30 天",
+      "file": "2026-11-18-day-05-philip-and-the-ethiopian-official.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-007",
+      "day": 6,
+      "date": "2026-11-19",
+      "title": "TNCG 每日三語故事｜第 6／30 天",
+      "file": "2026-11-19-day-06-council-of-nicaea.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-008",
+      "day": 7,
+      "date": "2026-11-20",
+      "title": "TNCG 每日三語故事｜Day 07／30",
+      "file": "2026-11-20-day-07-william-carey-serampore.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-009",
+      "day": 8,
+      "date": "2026-11-21",
+      "title": "TNCG 每日三語故事｜Day 08／30",
+      "file": "2026-11-21-day-08-maitrichit-chinese-baptist-community.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-010",
+      "day": 9,
+      "date": "2026-11-22",
+      "title": "TNCG 每日三語故事｜Day 09/30",
+      "file": "2026-11-22-day-09-lydia-philippi.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-011",
+      "day": 10,
+      "date": "2026-11-23",
+      "title": "TNCG 每日三語故事｜Day 10／30",
+      "file": "2026-11-23-day-10-edict-of-milan.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-012",
+      "day": 11,
+      "date": "2026-11-24",
+      "title": "TNCG 每日三語故事｜Day 11／30",
+      "file": "2026-11-24-day-11-hudson-taylor-china-inland-mission.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-013",
+      "day": 12,
+      "date": "2026-11-25",
+      "title": "TNCG 每日三語故事｜Day 12／30",
+      "file": "2026-11-25-day-12-mcgilvary-northern-thailand.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-014",
+      "day": 13,
+      "date": "2026-11-26",
+      "title": "TNCG 每日三語故事｜Day 13／30",
+      "file": "2026-11-26-day-13-good-samaritan.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-015",
+      "day": 14,
+      "date": "2026-11-27",
+      "title": "TNCG 每日三語故事｜Day 14／30",
+      "file": "2026-11-27-day-14-constantinople-creed.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-016",
+      "day": 15,
+      "date": "2026-11-28",
+      "title": "TNCG Daily Trilingual Story — Day 15/30",
+      "file": "2026-11-28-day-15-pandita-ramabai-education.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "manual_check"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Scripture-reference heading requires manual verification."
+    },
+    {
+      "id": "TNCG-STORY-017",
+      "day": 16,
+      "date": "2026-11-29",
+      "title": "TNCG Daily Trilingual Story — Day 16/30",
+      "file": "2026-11-29-day-16-thai-church-language.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    },
+    {
+      "id": "TNCG-STORY-018",
+      "day": 17,
+      "date": "2026-11-30",
+      "title": "TNCG 每日三語故事｜Day 17／30",
+      "file": "2026-11-30-day-17-four-friends-faith.md",
+      "tracks": [
+        "adult",
+        "children"
+      ],
+      "languages": [
+        "zh-Hant",
+        "en",
+        "th"
+      ],
+      "structural_audit": {
+        "adult_track": true,
+        "children_track": true,
+        "traditional_chinese": true,
+        "english": true,
+        "thai": true,
+        "thai_vocabulary": true,
+        "sentence_patterns": true,
+        "speaking_or_roleplay": true,
+        "tncg_graph": true,
+        "scripture_section": "heading_detected"
+      },
+      "publication_status": "content_review_pending",
+      "petros_visible": false,
+      "notes": "Automated structural presence check only; historical, theological, translation and pedagogy review remains pending."
+    }
+  ]
+}
