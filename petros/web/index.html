@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f6f3ed">
+<title>Petros — AI Learning Companion</title>
+<style>
+:root{--paper:#f6f3ed;--card:#fffdf9;--ink:#344653;--muted:#788891;--blue:#dce8eb;--blue2:#b9ced5;--sand:#e9dfcf;--line:#e8e3da;--accent:#647f8a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:620px;margin:auto;padding:18px 16px 44px}.top{display:flex;align-items:center;justify-content:space-between;margin:4px 0 24px}.brand{display:flex;align-items:center;gap:10px;font-weight:750;letter-spacing:.08em}.mark{width:42px;height:42px;border-radius:15px;background:#e5ece9;display:grid;place-items:center;color:#58727a;font-size:21px}.tag{font-size:11px;color:var(--muted);border:1px solid var(--line);padding:5px 9px;border-radius:99px}
+h1{font-size:27px;line-height:1.2;margin:8px 0 5px;font-weight:650;letter-spacing:-.03em}.sub{color:var(--muted);font-size:14px;margin:0 0 18px}
+.switches{display:flex;gap:7px;background:#ece8e0;padding:5px;border-radius:14px;margin:12px 0 18px}.switches button{flex:1;border:0;background:transparent;color:#66757c;padding:10px 5px;border-radius:10px;font-size:13px}.switches button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 4px #34465312}
+.hero{overflow:hidden;border-radius:22px;background:#e7edef;border:1px solid #dce5e5}.hero svg{display:block;width:100%;height:auto}.content{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:19px;margin-top:14px}.eyebrow{font-size:11px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}.title{font-size:23px;font-weight:650;margin:5px 0 9px}.desc{color:#586a72;margin:0}.question{background:#f1f3ef;border-radius:16px;padding:15px;margin-top:16px}.question b{display:block;margin-bottom:5px}.actions{display:flex;gap:9px;margin-top:14px}.primary,.secondary{border:0;border-radius:13px;padding:12px 14px;font-weight:600;font-size:14px}.primary{background:#6f8991;color:white;flex:1}.secondary{background:#edf0ec;color:#52666d}.index{margin-top:16px}.index summary{cursor:pointer;color:#5c7078;font-weight:600;padding:8px 0}.index a{display:block;color:#526a72;text-decoration:none;padding:8px 2px;border-bottom:1px solid var(--line);font-size:14px}.foot{font-size:12px;color:var(--muted);text-align:center;margin:22px 0 0}.status{font-size:12px;color:#7c8a8e;margin-top:12px}.hide{display:none}
+@media(min-width:560px){main{padding-top:28px}.content{padding:24px}}
+</style></head>
+<body><main>
+<header class="top"><div class="brand"><div class="mark">✦</div><div>PETROS<div style="font-size:11px;color:var(--muted);font-weight:450;letter-spacing:0">AI Learning Companion</div></div></div><span class="tag">TNCG · Preview</span></header>
+<h1 id="greeting">Let’s explore a story today.</h1><p class="sub" id="intro">Stories, thoughtful questions and three languages.</p>
+<div class="switches" role="group" aria-label="Language">
+<button data-lang="zh-Hant" aria-pressed="false">繁體中文</button><button data-lang="en" aria-pressed="true">English</button><button data-lang="th" aria-pressed="false">ไทย</button>
+</div>
+<div class="switches" role="group" aria-label="Learning track">
+<button data-track="children" aria-pressed="true" id="childBtn">Children</button><button data-track="adult" aria-pressed="false" id="adultBtn">Adult</button>
+</div>
+<section class="hero" aria-label="Soft watercolor-style story illustration">
+<svg viewBox="0 0 640 330" role="img" aria-label="A small boat on calm muted-blue water beneath a soft evening sky">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e7edef"/><stop offset="1" stop-color="#d8e4e4"/></linearGradient></defs>
+<rect width="640" height="330" fill="url(#sky)"/><circle cx="500" cy="82" r="34" fill="#f0e7d7" opacity=".8"/><path d="M0 195 Q100 175 200 198 T400 194 T640 192 V330 H0Z" fill="#c5d7d9"/><path d="M0 230 Q90 211 180 230 T360 229 T540 228 T720 230" fill="none" stroke="#a9c2c8" stroke-width="5" opacity=".6"/><path d="M0 267 Q100 249 200 267 T400 266 T640 264" fill="none" stroke="#aec5ca" stroke-width="4" opacity=".55"/>
+<path d="M214 205 Q320 229 430 205 L400 246 Q319 262 245 245Z" fill="#a58f7a"/><path d="M224 204 Q320 222 420 204" fill="none" stroke="#887a6c" stroke-width="5"/><path d="M320 203 V92" stroke="#8b8d86" stroke-width="5"/><path d="M315 100 L245 188 L315 188Z" fill="#f7f2e8"/><path d="M326 112 L393 190 L326 190Z" fill="#e9dfcf"/><path d="M0 290 Q120 277 240 292 T480 290 T700 292" fill="none" stroke="#b2c8cc" stroke-width="4" opacity=".7"/>
+<path d="M70 70 Q130 52 190 69 M100 92 Q151 80 204 92" stroke="#d0dcda" stroke-width="10" stroke-linecap="round" opacity=".7"/>
+</svg></section>
+<section class="content"><div class="eyebrow" id="dayline">DAY 2 · BIBLE STORY</div><div class="title" id="storyTitle">Jesus Calms the Storm</div><p class="desc" id="storyDesc">A storm frightened the disciples. Jesus spoke, and the wind and sea became calm.</p>
+<div class="question"><b id="qLabel">Petros asks…</b><span id="question">If you were in the boat, what might you be thinking?</span></div>
+<div class="actions"><button class="primary" id="startBtn">Start exploring</button><button class="secondary" id="voiceBtn" title="Voice control is planned">◖))</button></div>
+<div class="status" id="status">Course preview uses the existing TNCG Day 2 source file. The official index has not been changed.</div>
+<details class="index"><summary id="indexTitle">Short story index</summary><a href="https://github.com/Deepmind-hub777/tncg-native-cognition-graph/blob/main/09-learning-library/daily-trilingual-stories/2026-11-14-day-01-jesus-calls-the-disciples.md">Day 1 · Jesus Calls the Disciples</a><a href="https://github.com/Deepmind-hub777/tncg-native-cognition-graph/blob/main/09-learning-library/daily-trilingual-stories/2026-11-15-day-02-jesus-calms-the-storm.md">Day 2 · Jesus Calms the Storm</a></details>
+</section><p class="foot">Petros · Think · Speak · Discover</p>
+</main>
+<script>
+const copy={
+'en':{g:'Let’s explore a story today.',i:'Stories, thoughtful questions and three languages.',day:'DAY 2 · BIBLE STORY',title:'Jesus Calms the Storm',desc:'A storm frightened the disciples. Jesus spoke, and the wind and sea became calm.',q:'If you were in the boat, what might you be thinking?',ask:'Petros asks…',start:'Start exploring',idx:'Short story index',child:'Children',adult:'Adult'},
+'zh-Hant':{g:'今天一起探索一個故事。',i:'透過故事、思考與三種語言一起學習。',day:'第 2 天 · 聖經故事',title:'耶穌平靜風浪',desc:'風浪使門徒感到害怕。耶穌吩咐風和海，風浪就平靜下來。',q:'如果你在船上，你可能會想些什麼？',ask:'Petros 想問你……',start:'開始探索',idx:'簡短故事索引',child:'兒童版',adult:'成人版'},
+'th':{g:'วันนี้มาเรียนรู้เรื่องราวด้วยกัน',i:'เรียนรู้ผ่านเรื่องราว คำถาม และสามภาษา',day:'วันที่ 2 · เรื่องราวจากพระคัมภีร์',title:'พระเยซูทรงทำให้พายุสงบ',desc:'พายุทำให้สาวกรู้สึกกลัว พระเยซูตรัส แล้วลมและทะเลก็สงบลง',q:'ถ้าคุณอยู่ในเรือ คุณอาจกำลังคิดอะไรอยู่?',ask:'Petros อยากถามว่า…',start:'เริ่มเรียนรู้',idx:'สารบัญเรื่องราว',child:'เด็ก',adult:'ผู้ใหญ่'}
+};
+let lang='en',track='children';
+function render(){const c=copy[lang];document.documentElement.lang=lang==='zh-Hant'?'zh-Hant':lang;document.getElementById('greeting').textContent=c.g;document.getElementById('intro').textContent=c.i;document.getElementById('dayline').textContent=c.day;document.getElementById('storyTitle').textContent=c.title;document.getElementById('storyDesc').textContent=c.desc;document.getElementById('qLabel').textContent=c.ask;document.getElementById('question').textContent=c.q;document.getElementById('startBtn').textContent=c.start;document.getElementById('indexTitle').textContent=c.idx;document.getElementById('childBtn').textContent=c.child;document.getElementById('adultBtn').textContent=c.adult;document.querySelectorAll('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lang===lang)));document.querySelectorAll('[data-track]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.track===track)));}
+document.querySelectorAll('[data-lang]').forEach(b=>b.addEventListener('click',()=>{lang=b.dataset.lang;render()}));document.querySelectorAll('[data-track]').forEach(b=>b.addEventListener('click',()=>{track=b.dataset.track;render()}));
+document.getElementById('startBtn').addEventListener('click',()=>{const prompts={en:'Please guide me through the existing TNCG Day 2 story, '+track+' version, in English. Ask one thoughtful question at a time.', 'zh-Hant':'請使用現有 TNCG Day 2「耶穌平靜風浪」'+(track==='children'?'兒童版':'成人版')+'，以繁體中文一次問我一個引導問題。','th':'ช่วยพาฉันเรียนเรื่อง TNCG วันที่ 2 ฉบับ'+(track==='children'?'เด็ก':'ผู้ใหญ่')+'เป็นภาษาไทย และถามทีละคำถาม'};document.getElementById('status').textContent=prompts[lang]});document.getElementById('voiceBtn').addEventListener('click',()=>{document.getElementById('status').textContent='Voice commands are planned for a later integration. Use the language buttons for now.'});render();
+</script></body></html>
